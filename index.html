@@ -6,13 +6,56 @@
     <title>Items sold summary</title>
     <link href="styles.css" rel="stylesheet" type="text/css">
   </head>
-
-<div class="left">
-  <div class="logodiv">
-    <img class="logo" src="image/odin-lined.png"/>
-    <h1>ODIN</h1>
+<body>
+  <div class="left">
+    <div class="logodiv">
+      <img class="logo" src="image/odin-lined.png"/>
+      <h1>ODIN</h1>
+    </div>
   </div>
-</div>
+
+  <div class="right">
+    <div class="premier_block">
+      <p>This is not a real online service! You know you need somethink like this in your life to help you realize your deepest dreams. Sign up <i>now</i> to get started.</p>
+      <p>You <i>know</i> you want to.</p>
+    </div>
+    <div class="second_block">
+    <form id="myForm" action="" method="POST">
+      <legend>Let's do this!</legend>
+      <div class="form_block">
+        <div class="form-row">
+          <label for="f_name">FIRST NAME</label>
+          <input type="text" id="f_name" name="f_name">
+        </div>
+        <div class="form-row">
+          <label for="l_name">LAST NAME</label>
+          <input type="text" id="l_name" name="l_name">
+        </div>
+        <div class="form-row">
+          <label for="email">EMAIL</label>
+          <input type="email" id="email" name="email">
+        </div>
+        <div class="form-row">
+          <label for="phone_number">PHONE NUMBER</label>
+          <input type="tel" id="phone_number" name="phone_number">
+        </div>
+        <div class="form-row">
+          <label for="password">PASSWORD</label>
+          <input type="password" id="password" name="password" required>
+        </div>
+        <div class="form-row">
+          <label for="c_password">PASSWORD</label>
+          <input type="password" id="c_password" name="c_password" required>
+        </div>
+      </div>
+    </form>
+    </div>
+    <div class="troisieme_block">
+        <input type="submit" value="Create Account" form="myForm"/>
+      <p>Already have an account? <a href="login">Log in</a></p>
+    </div>
+  </div>
+</body>
 
 </html>
 
